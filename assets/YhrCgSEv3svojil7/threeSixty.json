@@ -1,0 +1,27 @@
+{
+  "version": "3.104.35448.0",
+  "course_id": "667yuocTiym",
+  "title": "ایم٥ سائیکل_٢٧ مارچ",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Topic 1"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5jCE5SljR59",
+      "title": "M5 cycle",
+      "scene_index": "1.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1300,
+    "height": 791
+  },
+  "stage": {
+    "width": 1280,
+    "height": 720
+  }
+}
